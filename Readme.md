@@ -41,4 +41,8 @@ It simulates a real-world **central bank data quality environment**.
 
 ## 📊 Data Quality Score
 
-DQ Score = (Completeness + Validity + Consistency + Uniqueness) / 4
+DQ Score =
+(Completeness * 0.30)
++ (Validity * 0.30)
++ (Consistency * 0.20)
++ (Uniqueness * 0.20)
